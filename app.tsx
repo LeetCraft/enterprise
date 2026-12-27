@@ -53,8 +53,8 @@ function linkFor(p: Product): { url: string; label: string } | null {
   return { url: (p.web ?? p.ios)!, label: p.web ? "Open" : "Get" };
 }
 
-const Logo = () => (
-  <svg className="logo" viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="1.25" aria-hidden="true">
+const Logo = ({ width }: { width: number }) => (
+  <svg className="logo" viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth={width} aria-hidden="true">
     <polygon points="50,5 95,50 50,95 5,50" pathLength="1" />
     <polyline points="30,50 30,70 50,70" pathLength="1" />
   </svg>
@@ -134,15 +134,22 @@ const Anchor = () => {
 
 export const App = () => (
   <>
-    <header className="hero">
-      <Logo />
-      <h1>LeetCraft</h1>
-      <p className="slogan">Crafting software for the world</p>
+    <header className="top">
+      <a href="/" className="brand" aria-label="LeetCraft, home"><Logo width={4} /></a>
       <nav aria-label="Main">
         <a href="#portfolio">Portfolio</a>
         <a href="#contact">Contact</a>
       </nav>
     </header>
+
+    <div className="hero">
+      <div>
+        <h1>LeetCraft</h1>
+        <p className="slogan">Crafting software for the world</p>
+        <a href="#portfolio" className="button">See the portfolio</a>
+      </div>
+      <Logo width={0.35} />
+    </div>
 
     <main>
       <section className="services" aria-label="What we do">
