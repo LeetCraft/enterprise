@@ -47,9 +47,10 @@ function linkFor(p: Product): { url: string; label: string } | null {
 }
 
 const Logo = () => (
-  <svg className="logo" viewBox="0 0 100 100" aria-hidden="true">
-    <rect x="16" y="16" width="68" height="68" rx="9" transform="rotate(45 50 50)" fill="currentColor" />
-    <path d="M41 31V63H64" fill="none" stroke="var(--paper)" strokeWidth="9" />
+  <svg className="logo" viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="1.25" aria-hidden="true">
+    {/* Minimalist diamond/rhombus with inner L shape */}
+    <polygon points="50,5 95,50 50,95 5,50" />
+    <polyline points="30,50 30,70 50,70" strokeLinecap="square" />
   </svg>
 );
 
@@ -135,6 +136,18 @@ const App = () => (
         <h2 id="products" className="section-title">Our products</h2>
         <ul className="cards">
           {PRODUCTS.map((p) => <Card key={p.name} p={p} />)}
+          {["01", "02", "03"].map((n) => (
+            <li className="card" key={n}>
+              <span className="stealth-icon" aria-hidden="true">
+                <svg viewBox="0 0 100 100"><polygon points="50,20 80,50 50,80 20,50" /></svg>
+              </span>
+              <div>
+                <h3>Stealth {n}</h3>
+                <p className="kind">Web</p>
+                <p>In private development.</p>
+              </div>
+            </li>
+          ))}
           <li className="card soon">
             <div>
               <h3>More coming</h3>
