@@ -85,7 +85,7 @@ ${PRODUCTS.map((p) => {
 
 - [Home page](${SITE}/): services, portfolio and contact
 - [Legal notice](${SITE}/legal): publisher, company registration and host
-- [Privacy policy](${SITE}/privacy): website and apps
+- [Privacy policies](${SITE}/privacy): website, Top Z, Dogodoku and Klik AI, with links to the others
 - Contact: ${EMAIL}
 `);
 console.log("docs/ is ready");

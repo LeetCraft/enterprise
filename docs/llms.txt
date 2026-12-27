@@ -22,5 +22,5 @@ This is the public portfolio only: LeetCraft has other projects, and more are co
 
 - [Home page](https://leetcraft.net/): services, portfolio and contact
 - [Legal notice](https://leetcraft.net/legal): publisher, company registration and host
-- [Privacy policy](https://leetcraft.net/privacy): website and apps
+- [Privacy policies](https://leetcraft.net/privacy): website, Top Z, Dogodoku and Klik AI, with links to the others
 - Contact: hello@leetcraft.net
