@@ -13,26 +13,10 @@ export const SERVICES = [
 
 export const PRODUCTS: Product[] = [
   {
-    name: "Kleopatra", kind: "SaaS", icon: "/apps/kleopatra.jpg",
-    text: "Encrypted password manager and PGP tools.", short: "Passwords and PGP",
-    web: "https://kleopatra.app",
-  },
-  {
-    name: "Top Z: Army Survival", kind: "Game", icon: "/apps/topz.jpg",
-    text: "Lead your squad across the bridge against the zombies.", short: "Soldiers vs zombies",
-    ios: "https://apps.apple.com/app/id6847925749",
-  },
-  {
     name: "Dogodoku", kind: "Puzzle game", icon: "/apps/dogodoku.jpg",
     text: "A calm logic puzzle full of dogs.", short: "Dog logic puzzle",
     ios: "https://apps.apple.com/app/id6835055284",
     android: "https://play.google.com/store/apps/details?id=com.dogodoku.app",
-  },
-  {
-    name: "Klik AI", kind: "AI app", icon: "/apps/klik.jpg",
-    text: "AI video generator for Android.", short: "AI video generator",
-    web: "https://klik-ai.azerazer.app",
-    android: "https://play.google.com/store/apps/details?id=com.leetcraft.klikai",
   },
   {
     name: "Aminoka", kind: "Social app", icon: "/apps/aminoka.jpg",
@@ -40,6 +24,22 @@ export const PRODUCTS: Product[] = [
     web: "https://aminoka.com",
     ios: "https://apps.apple.com/app/id6755978630",
     android: "https://play.google.com/store/apps/details?id=com.leetcraft.aminoka",
+  },
+  {
+    name: "Top Z: Army Survival", kind: "Game", icon: "/apps/topz.jpg",
+    text: "Lead your squad across the bridge against the zombies.", short: "Soldiers vs zombies",
+    ios: "https://apps.apple.com/app/id6847925749",
+  },
+  {
+    name: "Kleopatra", kind: "SaaS", icon: "/apps/kleopatra.jpg",
+    text: "Encrypted password manager and PGP tools.", short: "Passwords and PGP",
+    web: "https://kleopatra.app",
+  },
+  {
+    name: "Klik AI", kind: "AI app", icon: "/apps/klik.jpg",
+    text: "AI video generator for Android.", short: "AI video generator",
+    web: "https://klik-ai.azerazer.app",
+    android: "https://play.google.com/store/apps/details?id=com.leetcraft.klikai",
   },
 ];
 
@@ -61,6 +61,20 @@ const Logo = () => (
   </svg>
 );
 
+const ICONS = {
+  apple: <path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701" />,
+  play: <path fill="currentColor" d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z" />,
+  web: <path fill="none" stroke="currentColor" strokeWidth="1.8" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20M2 12h20M12 2c5.5 5.5 5.5 14.5 0 20M12 2c-5.5 5.5-5.5 14.5 0 20" />,
+};
+
+/** Small store badge: logo and name, or the logo alone in a round button. */
+const Badge = ({ href, icon, label, title, compact }: { href: string; icon: keyof typeof ICONS; label: string; title: string; compact?: boolean }) => (
+  <a className={`badge badge-${icon}${compact ? " compact" : ""}`} href={href} aria-label={title} title={compact ? label : undefined}>
+    <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">{ICONS[icon]}</svg>
+    {!compact && label}
+  </a>
+);
+
 const Card = ({ p }: { p: Product }) => (
   <li className="card">
     <img src={p.icon} alt="" width="64" height="64" />
@@ -68,12 +82,12 @@ const Card = ({ p }: { p: Product }) => (
       <h3>{p.name}</h3>
       <p className="kind">{p.kind}</p>
       <p>{p.text}</p>
-      <p className="links">
-        {p.web && <a href={p.web} aria-label={`${p.name}, website`}>Website</a>}
-        {p.ios && <a href={p.ios} aria-label={`${p.name} on the App Store`}>App Store</a>}
-        {p.android && <a href={p.android} aria-label={`${p.name} on Google Play`}>Google Play</a>}
-      </p>
     </div>
+    <p className="links">
+      {p.ios && <Badge href={p.ios} icon="apple" label="App Store" title={`${p.name} on the App Store`} />}
+      {p.android && <Badge href={p.android} icon="play" label="Google Play" title={`${p.name} on Google Play`} />}
+      {p.web && <Badge href={p.web} icon="web" label="Website" title={`${p.name}, website`} compact={!!(p.ios && p.android)} />}
+    </p>
   </li>
 );
 

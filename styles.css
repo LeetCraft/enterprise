@@ -85,21 +85,31 @@ section { padding: clamp(2.5rem, 6vw, 4.5rem) 0; border-top: 1px solid var(--lin
 
 .cards { list-style: none; display: grid; gap: 1rem; }
 
-.card { display: flex; gap: 1.1rem; padding: clamp(1.1rem, 3vw, 1.6rem); background: #fff; border: 1px solid var(--line); border-radius: 18px; }
+.card { container-type: inline-size; display: grid; grid-template-columns: auto 1fr; grid-template-rows: 1fr auto; gap: 1.1rem; padding: clamp(1.1rem, 3vw, 1.6rem); background: #fff; border: 1px solid var(--line); border-radius: 18px; }
 .card img { flex: none; width: 64px; height: 64px; border-radius: 15px; }
 .card h3 { font-size: 1.1em; font-weight: 500; line-height: 1.3; }
 .card p { color: var(--soft); }
 .card .kind { font-size: 0.9em; margin-bottom: 0.4rem; }
-.card .links { display: flex; flex-wrap: wrap; gap: 0.1rem 1.25rem; margin-top: 0.4rem; color: var(--ink); }
-.card .links a { padding: 0.35rem 0; }
-.soon { background: none; border-style: dashed; border-color: #b9b9b4; align-items: center; }
+.card .links { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.badge { display: inline-flex; align-items: center; justify-content: center; gap: 0.45rem; height: 2.5rem; padding: 0 0.9rem; border: 1px solid var(--ink); border-radius: 0.7rem; background: var(--ink); color: #fff; font-size: 0.875rem; font-weight: 500; line-height: 1; text-decoration: none; white-space: nowrap; }
+.badge svg { flex: none; }
+.badge-apple svg { margin-top: -2px; }
+.badge-web { background: none; border-color: var(--line); color: var(--ink); }
+.badge.compact { width: 2.5rem; padding: 0; }
+.badge:hover { background: #3a3a3a; }
+.badge-web:hover { background: none; border-color: var(--ink); }
+@container (max-width: 19.5rem) {
+  .card .links { gap: 0.35rem; }
+  .badge { gap: 0.35rem; padding: 0 0.6rem; font-size: 0.8125rem; }
+}
+.soon { grid-template-columns: 1fr; grid-template-rows: auto; background: none; border-style: dashed; border-color: #b9b9b4; align-items: center; }
 
-@media (min-width: 44rem) {
+@media (min-width: 47rem) {
   .services { grid-template-columns: repeat(3, 1fr); gap: 2rem; }
   .cards { grid-template-columns: 1fr 1fr; }
 }
 
-@media (min-width: 68rem) {
+@media (min-width: 72rem) {
   .cards { grid-template-columns: repeat(6, 1fr); }
   .card { grid-column: span 2; }
 }

@@ -12,11 +12,11 @@ This is the public portfolio only: LeetCraft has other projects, and more are co
 
 ## Public portfolio
 
-- [Kleopatra](https://kleopatra.app): SaaS. Encrypted password manager and PGP tools.
-- [Top Z: Army Survival](https://apps.apple.com/app/id6847925749): Game. Lead your squad across the bridge against the zombies.
 - [Dogodoku](https://apps.apple.com/app/id6835055284): Puzzle game. A calm logic puzzle full of dogs. Also: [Google Play](https://play.google.com/store/apps/details?id=com.dogodoku.app)
-- [Klik AI](https://klik-ai.azerazer.app): AI app. AI video generator for Android. Also: [Google Play](https://play.google.com/store/apps/details?id=com.leetcraft.klikai)
 - [Aminoka](https://aminoka.com): Social app. Communities for fans, with chats, wikis and characters. Also: [App Store](https://apps.apple.com/app/id6755978630), [Google Play](https://play.google.com/store/apps/details?id=com.leetcraft.aminoka)
+- [Top Z: Army Survival](https://apps.apple.com/app/id6847925749): Game. Lead your squad across the bridge against the zombies.
+- [Kleopatra](https://kleopatra.app): SaaS. Encrypted password manager and PGP tools.
+- [Klik AI](https://klik-ai.azerazer.app): AI app. AI video generator for Android. Also: [Google Play](https://play.google.com/store/apps/details?id=com.leetcraft.klikai)
 
 ## Company
 
