@@ -5,7 +5,7 @@
   "private": true,
   "scripts": {
     "dev": "bun --hot ./index.ts",
-    "build": "bun build ./index.html --outdir ./docs"
+    "build": "rm -f docs/index-* && bun build ./index.html --outdir ./docs --minify --define process.env.NODE_ENV='\"production\"' --external '/fonts/*'"
   },
   "devDependencies": {
     "@types/bun": "latest",

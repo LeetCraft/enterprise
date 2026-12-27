@@ -1,0 +1,21 @@
+@font-face { font-family: 'Inter'; src: url('/fonts/inter.woff2') format('woff2'); font-weight: 100 600; font-display: swap; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; font-weight: 350;
+       background: #fafaf9; color: #1a1a1a; line-height: 1.7; -webkit-font-smoothing: antialiased; }
+main { max-width: 44rem; margin: 0 auto; padding: 2rem 1.5rem 4rem; }
+nav { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem; font-size: .9rem; margin-bottom: 3rem; }
+nav span { display: flex; gap: 1.25rem; }
+nav .home { letter-spacing: .2em; text-transform: uppercase; text-decoration: none; }
+h1 { font-weight: 200; font-size: clamp(1.75rem, 5vw, 2.5rem); line-height: 1.25; margin: 0 0 .5rem; }
+h2 { font-weight: 500; font-size: 1.1rem; margin: 2.25rem 0 .5rem; }
+p, ul { margin: 0 0 1rem; }
+ul { padding-left: 1.25rem; }
+li { margin-bottom: .5rem; }
+strong { font-weight: 500; }
+a { color: inherit; text-underline-offset: 3px; }
+dl { display: grid; grid-template-columns: minmax(9rem, auto) 1fr; gap: .4rem 1.5rem; margin: 0 0 1rem; }
+dt { color: #666; }
+dd { margin: 0; overflow-wrap: anywhere; }
+.date { color: #666; font-size: .9rem; }
+hr { border: 0; border-top: 1px solid #ddd; margin: 4rem 0; }
+@media (max-width: 480px) { dl { grid-template-columns: 1fr; gap: 0; } dd { margin-bottom: .75rem; } }

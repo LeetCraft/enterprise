@@ -1,141 +1,108 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/inter.woff2') format('woff2');
+  font-weight: 100 600;
+  font-display: swap;
 }
 
-html, body, #root {
-  height: 100%;
-  width: 100%;
-}
+* { margin: 0; padding: 0; box-sizing: border-box; }
 
 body {
   font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-weight: 350;
   background: #fafaf9;
   color: #1a1a1a;
+  line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-.container {
-  min-height: 100vh;
+a { color: inherit; }
+
+.hero {
+  min-height: 72vh;
   display: flex;
   flex-direction: column;
-  justify-content: center;
   align-items: center;
-  padding: 2rem;
-}
-
-.logo {
-  margin-bottom: 3rem;
-}
-
-.logo svg {
-  width: 100px;
-  height: 100px;
-}
-
-.brand {
+  justify-content: center;
   text-align: center;
-  margin-bottom: 4rem;
+  padding: 4rem 1.5rem 3rem;
 }
+
+.logo svg { display: block; width: 100px; height: 100px; margin-bottom: 2.5rem; }
 
 .title {
-  font-size: clamp(3rem, 8vw, 6rem);
+  font-size: clamp(2.25rem, 9vw, 6rem);
   font-weight: 100;
+  line-height: 1.1;
   letter-spacing: 0.3em;
+  margin-right: -0.3em; /* the last letter's spacing would push the name off centre */
   text-transform: uppercase;
-  margin-bottom: 0.75rem;
-}
-
-.flag {
-  font-size: 1.5rem;
-  margin-top: 1rem;
 }
 
 .tagline {
-  font-size: clamp(1rem, 3vw, 1.25rem);
-  font-weight: 200;
-  letter-spacing: 0.15em;
-  color: #666;
-  text-transform: uppercase;
-  margin-bottom: 0.5rem;
-}
-
-.location {
-  font-size: clamp(0.875rem, 2vw, 1rem);
-  font-weight: 200;
-  letter-spacing: 0.1em;
-  color: #888;
-}
-
-.services {
   display: flex;
-  gap: 2rem;
-  margin-bottom: 4rem;
   flex-wrap: wrap;
   justify-content: center;
-}
-
-.service {
-  font-size: 1.125rem;
+  margin-top: 1.5rem;
+  font-size: clamp(0.95rem, 2.5vw, 1.2rem);
   font-weight: 300;
-  letter-spacing: 0.1em;
-  color: #888;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
+  color: #555;
 }
 
-.divider {
-  width: 1px;
-  height: 16px;
-  background: #ddd;
-  align-self: center;
+.tagline span + span::before { content: "·"; margin: 0 0.75em; }
+
+main { max-width: 64rem; margin: 0 auto; padding: 0 1.5rem; }
+
+.services {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.5rem;
+  padding: 3rem 0;
+  border-top: 1px solid #ddd;
 }
 
-.contact {
-  text-align: center;
-}
+.services h2 { font-size: 1.15rem; font-weight: 500; margin-bottom: 0.5rem; }
+.services p { color: #555; }
 
-.contact-label {
-  font-size: 0.875rem;
-  font-weight: 200;
-  letter-spacing: 0.2em;
-  color: #999;
-  text-transform: uppercase;
-  margin-bottom: 0.75rem;
-}
+.section-title { font-size: 1.5rem; font-weight: 300; text-align: center; margin-bottom: 2rem; }
 
-.contact-email {
-  font-size: 1.25rem;
-  font-weight: 200;
-  letter-spacing: 0.05em;
-  color: #1a1a1a;
-  text-decoration: none;
-  border-bottom: 1px solid transparent;
-  transition: border-color 0.3s ease;
-}
+section[aria-labelledby] { padding: 3rem 0; border-top: 1px solid #ddd; }
 
-.contact-email:hover {
-  border-bottom-color: #1a1a1a;
-}
+.apps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem 1.5rem; }
+
+.app { display: flex; flex-direction: column; align-items: center; text-align: center; text-decoration: none; }
+.app img { border-radius: 16px; margin-bottom: 0.9rem; transition: transform 0.2s ease; }
+.app:hover img { transform: translateY(-3px); }
+.app:hover .app-name { text-decoration: underline; text-underline-offset: 3px; }
+.app-name { font-weight: 500; }
+.app-kind { color: #666; font-size: 0.9rem; }
+
+.contact { text-align: center; }
+.contact-email { font-size: 1.25rem; font-weight: 300; text-underline-offset: 5px; text-decoration-thickness: 1px; }
 
 .footer {
-  position: absolute;
-  bottom: 2rem;
-  font-size: 0.875rem;
-  font-weight: 200;
-  letter-spacing: 0.1em;
-  color: #bbb;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem 1.75rem;
+  padding: 2.5rem 1.5rem;
+  font-size: 0.9rem;
+  color: #666;
 }
 
-@media (max-width: 480px) {
-  .services {
-    flex-direction: column;
-    gap: 1rem;
-    align-items: center;
-  }
+.footer a { text-underline-offset: 3px; }
 
-  .divider {
-    display: none;
-  }
+@media (max-width: 640px) {
+  .hero { min-height: 64vh; }
+  .services { grid-template-columns: 1fr; gap: 1.75rem; }
+  .apps { grid-template-columns: 1fr; }
+  .tagline { flex-direction: column; gap: 0.35rem; }
+  .tagline span + span::before { content: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .app img { transition: none; }
 }
