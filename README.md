@@ -11,4 +11,4 @@ Contact: hello@leetcraft.net
 
 ## Site
 
-`bun run build` writes the home page to `docs/` (GitHub Pages). `docs/app-ads.txt`, `docs/privacy.html`, `docs/legal.html`, `docs/site.css`, `docs/apps/` and `docs/fonts/` are edited by hand.
+`bun run build` writes the home page, `robots.txt`, `sitemap.xml` and `llms.txt` to `docs/` (GitHub Pages). `docs/app-ads.txt`, `docs/privacy.html`, `docs/legal.html`, `docs/site.css`, `docs/apps/` and `docs/fonts/` are edited by hand.

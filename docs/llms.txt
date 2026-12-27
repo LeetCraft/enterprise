@@ -1,0 +1,26 @@
+# LeetCraft
+
+> LeetCraft is an independent French studio for SaaS products, mobile apps and games, and cybersecurity.
+
+This is the public portfolio only: LeetCraft has other projects, and more are coming.
+
+## What we do
+
+- SaaS: Web platforms and online services, from the first idea to daily operation.
+- Mobile Apps & Games: Apps and games for iPhone and Android, designed, built and published in-house.
+- Cybersecurity: Secure design, protection and hardening for applications and infrastructure.
+
+## Public portfolio
+
+- [Kleopatra](https://kleopatra.app): SaaS. Encrypted password manager and PGP tools.
+- [Top Z: Army Survival](https://apps.apple.com/app/id6847925749): Game. Lead your squad across the bridge against the zombies.
+- [Dogodoku](https://apps.apple.com/app/id6835055284): Puzzle game. A calm logic puzzle full of dogs. Also: [Google Play](https://play.google.com/store/apps/details?id=com.dogodoku.app)
+- [Klik AI](https://klik-ai.azerazer.app): AI app. AI video generator for Android. Also: [Google Play](https://play.google.com/store/apps/details?id=com.leetcraft.klikai)
+- [Aminoka](https://aminoka.com): Social app. Communities for fans, with chats, wikis and characters. Also: [App Store](https://apps.apple.com/app/id6755978630), [Google Play](https://play.google.com/store/apps/details?id=com.leetcraft.aminoka)
+
+## Company
+
+- [Home page](https://leetcraft.net/): services, portfolio and contact
+- [Legal notice](https://leetcraft.net/legal): publisher, company registration and host
+- [Privacy policy](https://leetcraft.net/privacy): website and apps
+- Contact: hello@leetcraft.net

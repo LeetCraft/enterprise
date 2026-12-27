@@ -1,0 +1,6 @@
+# Search engines and AI assistants are welcome.
+# Summary for language models: https://leetcraft.net/llms.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://leetcraft.net/sitemap.xml
