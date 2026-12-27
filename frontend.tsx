@@ -28,6 +28,12 @@ const PRODUCTS: Product[] = [
     android: "https://play.google.com/store/apps/details?id=com.dogodoku.app",
   },
   {
+    name: "Klik AI", kind: "AI app", icon: "/apps/klik.jpg",
+    text: "AI video generator for Android.", short: "AI video generator",
+    web: "https://klik-ai.azerazer.app",
+    android: "https://play.google.com/store/apps/details?id=com.leetcraft.klikai",
+  },
+  {
     name: "Aminoka", kind: "Social app", icon: "/apps/aminoka.jpg",
     text: "Communities for fans, with chats, wikis and characters.", short: "Fan communities",
     web: "https://aminoka.com",

@@ -94,13 +94,11 @@ section { padding: clamp(2.5rem, 6vw, 4.5rem) 0; border-top: 1px solid var(--lin
 @media (min-width: 44rem) {
   .services { grid-template-columns: repeat(3, 1fr); gap: 2rem; }
   .cards { grid-template-columns: 1fr 1fr; }
-  .soon { grid-column: 1 / -1; }
 }
 
 @media (min-width: 68rem) {
   .cards { grid-template-columns: repeat(6, 1fr); }
   .card { grid-column: span 2; }
-  .soon { grid-column: span 4; }
 }
 
 .contact-email { font-size: clamp(1.25rem, 5vw, 2rem); font-weight: 300; text-underline-offset: 6px; text-decoration-thickness: 1px; }
