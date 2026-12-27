@@ -133,25 +133,13 @@ const App = () => (
       </section>
 
       <section aria-labelledby="products">
-        <h2 id="products" className="section-title">Our products</h2>
+        <h2 id="products" className="section-title">Public portfolio</h2>
         <ul className="cards">
           {PRODUCTS.map((p) => <Card key={p.name} p={p} />)}
-          {["01", "02", "03"].map((n) => (
-            <li className="card" key={n}>
-              <span className="stealth-icon" aria-hidden="true">
-                <svg viewBox="0 0 100 100"><polygon points="50,20 80,50 50,80 20,50" /></svg>
-              </span>
-              <div>
-                <h3>Stealth {n}</h3>
-                <p className="kind">Web</p>
-                <p>In private development.</p>
-              </div>
-            </li>
-          ))}
           <li className="card soon">
             <div>
-              <h3>More coming</h3>
-              <p>New apps, games and tools are in the works.</p>
+              <h3>And more</h3>
+              <p>This is only our public portfolio. We have other projects too, and more are coming.</p>
             </div>
           </li>
         </ul>

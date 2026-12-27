@@ -89,13 +89,12 @@ section { padding: clamp(2.5rem, 6vw, 4.5rem) 0; border-top: 1px solid var(--lin
 .card .kind { font-size: 0.9em; margin-bottom: 0.4rem; }
 .card .links { display: flex; flex-wrap: wrap; gap: 0.1rem 1.25rem; margin-top: 0.4rem; color: var(--ink); }
 .card .links a { padding: 0.35rem 0; }
-.stealth-icon { flex: none; width: 64px; height: 64px; border-radius: 15px; border: 1px solid var(--line); }
-.stealth-icon svg { display: block; fill: none; stroke: var(--ink); stroke-width: 2; stroke-dasharray: 5 5; }
 .soon { background: none; border-style: dashed; border-color: #b9b9b4; align-items: center; }
 
 @media (min-width: 44rem) {
   .services { grid-template-columns: repeat(3, 1fr); gap: 2rem; }
   .cards { grid-template-columns: 1fr 1fr; }
+  .soon { grid-column: 1 / -1; }
 }
 
 @media (min-width: 68rem) {
