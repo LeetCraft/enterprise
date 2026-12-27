@@ -54,10 +54,9 @@ function linkFor(p: Product): { url: string; label: string } | null {
 }
 
 const Logo = () => (
-  <svg className="logo" viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="4" aria-hidden="true">
-    {/* Minimalist diamond/rhombus with inner L shape */}
-    <polygon points="50,5 95,50 50,95 5,50" />
-    <polyline points="30,50 30,70 50,70" strokeLinecap="square" />
+  <svg className="logo" viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="1.25" aria-hidden="true">
+    <polygon points="50,5 95,50 50,95 5,50" pathLength="1" />
+    <polyline points="30,50 30,70 50,70" pathLength="1" />
   </svg>
 );
 
@@ -135,28 +134,15 @@ const Anchor = () => {
 
 export const App = () => (
   <>
-    <header className="top">
-      <a href="/" className="brand" aria-label="LeetCraft, home"><Logo /> LeetCraft</a>
+    <header className="hero">
+      <Logo />
+      <h1>LeetCraft</h1>
+      <p className="slogan">Crafting software for the world</p>
       <nav aria-label="Main">
         <a href="#portfolio">Portfolio</a>
         <a href="#contact">Contact</a>
       </nav>
     </header>
-
-    <div className="hero">
-      <div>
-        <h1>We design, build and run our own software.</h1>
-        <p>{INTRO}</p>
-        <p className="actions">
-          <a href="#portfolio" className="button">See the portfolio</a>
-          <a href="mailto:hello@leetcraft.net">Write to us</a>
-        </p>
-      </div>
-      <svg className="mark" viewBox="0 0 100 100" fill="none" stroke="currentColor" strokeWidth="0.35" aria-hidden="true">
-        <polygon points="50,1 99,50 50,99 1,50" pathLength="1" />
-        <polyline points="28,50 28,72 50,72" pathLength="1" />
-      </svg>
-    </div>
 
     <main>
       <section className="services" aria-label="What we do">
