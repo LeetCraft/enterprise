@@ -5,8 +5,11 @@
 google.com, pub-6240127336871876, DIRECT, f08c47fec0942fa0
 unity.com, 160312780, DIRECT, 96cabb5fbdde37a7
 pangleglobal.com, 5045821, DIRECT
+inmobi.com, f50253641deb4634a8ae0168d87e22d9, DIRECT, 83e75a7ae333ca9d
 
 # Resellers
+mintegral.com, 10003, RESELLER
+vidazoo.com, 6ab4e4454da99de3c4d515c9, RESELLER, b6ada874b4d7d0b2
 opera.com, pub13738037153024, RESELLER, 55a0c5fd61378de3
 taurusx.com, 80068, RESELLER
 inmobi.com, c4319f8d812c4c93af6af06d3a10bf33, RESELLER, 83e75a7ae333ca9d
