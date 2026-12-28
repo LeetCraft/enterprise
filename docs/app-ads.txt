@@ -8,6 +8,7 @@ pangleglobal.com, 5045821, DIRECT
 inmobi.com, f50253641deb4634a8ae0168d87e22d9, DIRECT, 83e75a7ae333ca9d
 
 # Resellers
+facebook.com, 1856496678973304, RESELLER, c3e20eee3f780d68
 mintegral.com, 10003, RESELLER
 vidazoo.com, 6ab4e4454da99de3c4d515c9, RESELLER, b6ada874b4d7d0b2
 opera.com, pub13738037153024, RESELLER, 55a0c5fd61378de3
